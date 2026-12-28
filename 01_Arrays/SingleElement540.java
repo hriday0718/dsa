@@ -32,13 +32,12 @@ public class SingleElement540 {
                     result = A[mid];
                     break;
                 }
-
-                if(mid == n-1 && A[mid] != A[n-2]){
+                else if(mid == n-1 && A[mid] != A[n-2]){
                     result = A[mid];
                     break;
                 }
-
-                if(A[mid-1] != A[mid] && A[mid] != A[mid+1]){
+                else if(mid != 0 && mid != n-1 &&
+                        A[mid-1] != A[mid] && A[mid] != A[mid+1]){
                     result = A[mid];
                     break;
                 }
